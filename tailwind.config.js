@@ -7,6 +7,7 @@ module.exports = {
     extend: {
       colors: {
         primary: "#030014",
+        secondary: "#151312",
         accent: {
           100: "#0ea",
         },
